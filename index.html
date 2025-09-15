@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Travel Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Travel Explorer</h1>
+        <p>Click a destination to get a unique AI-generated guide!</p>
+        <div class="buttons">
+            <button onclick="getPlaceInfo('Goa, India')">Goa</button>
+            <button onclick="getPlaceInfo('Jaipur, the Pink City')">Jaipur</button>
+            <button onclick="getPlaceInfo('the backwaters of Kerala')">Kerala</button>
+        </div>
+
+        <div id="result-card" class="hidden">
+            <div id="loader" class="hidden"></div>
+            <img id="placeImage" src="" alt="AI generated image of the place">
+            <p id="placeContent"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
